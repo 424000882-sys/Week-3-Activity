@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luke Arellano // System Portfolio Hub</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+        :root {
+            --bg-base: #0f0f11;
+            --bg-surface: #16161a;
+            --border-tech: #242429;
+            --text-bright: #f4f4f6;
+            --text-dim: #8e8e93;
+        }
+        body {
+            background-color: var(--bg-base);
+            color: var(--text-bright);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            line-height: 1.6;
+            padding: 0 20px;
+        }
+        header {
+            max-width: 800px;
+            margin: 40px auto;
+            padding-bottom: 30px;
+            border-bottom: 1px dashed var(--border-tech);
+        }
+        .header-title {
+            font-size: 2rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+        .header-sub {
+            color: var(--text-dim);
+            font-size: 0.95rem;
+            margin-top: 4px;
+        }
+        nav {
+            margin-top: 20px;
+        }
+        nav a {
+            color: var(--text-dim);
+            text-decoration: none;
+            font-size: 0.9rem;
+            margin-right: 15px;
+            transition: color 0.2s ease;
+        }
+        nav a.active, nav a:hover {
+            color: var(--text-bright);
+            font-weight: 600;
+        }
+        main {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .intro-section {
+            display: grid;
+            grid-template-columns: 180px 1fr;
+            gap: 30px;
+            align-items: center;
+            padding: 40px 0;
+        }
+        .profile-frame {
+            width: 180px;
+            height: 180px;
+            border: 1px solid var(--border-tech);
+            background-color: var(--bg-surface);
+            padding: 8px;
+        }
+        .profile-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: grayscale(100%) contrast(110%);
+        }
+        .bio-text h2 {
+            font-size: 1.4rem;
+            margin-bottom: 12px;
+        }
+        .bio-text p {
+            color: var(--text-dim);
+            font-size: 0.95rem;
+            margin-bottom: 15px;
+        }
+        .hobbies-section {
+            border-top: 1px solid var(--border-tech);
+            padding: 40px 0;
+        }
+        .hobbies-section h2 {
+            font-size: 1.25rem;
+            margin-bottom: 25px;
+            letter-spacing: 0.5px;
+        }
+        .hobby-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        .hobby-card {
+            background-color: var(--bg-surface);
+            border: 1px solid var(--border-tech);
+            padding: 25px;
+        }
+        .hobby-card h3 {
+            font-size: 1rem;
+            margin-bottom: 8px;
+            color: var(--text-bright);
+        }
+        .hobby-card p {
+            color: var(--text-dim);
+            font-size: 0.88rem;
+        }
+        footer {
+            max-width: 800px;
+            margin: 60px auto 40px auto;
+            border-top: 1px solid var(--border-tech);
+            padding-top: 20px;
+            text-align: center;
+        }
+        footer p {
+            color: #44444a;
+            font-size: 0.8rem;
+            letter-spacing: 0.5px;
+        }
+        @media (max-width: 600px) {
+            .intro-section {
+                grid-template-columns: 1fr;
+                justify-items: center;
+                text-align: center;
+            }
+            .hobby-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 class="header-title">LUKE ARELLANO</h1>
+        <p class="header-sub">Information Technology Major // Computing Security Foundations</p>
+        <nav>
+            <a href="index.html" class="active">[ 01 // Overview Hub ]</a>
+            <a href="contact.html">[ 02 // Connection Form ]</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="intro-section">
+            <div class="profile-frame">
+                <img src="images/picture.jpg.jpg" alt="System Operator Identity Avatar">
+            </div>
+            <article class="bio-text">
+                <h2>System Architecture & Development</h2>
+                <p>Hello! I am an Information Technology student dedicated to mastering system mechanics, responsive interface engineering, and analyzing security frameworks. I focus on implementing highly structured code foundations that bridge functionality with defensive design principles.</p>
+                <p>Beyond academic laboratory computations, I focus my time on technical instrumentation tracking, pursuing physical strength conditioning goals, and exploring interactive media lore architectures.</p>
+            </article>
+        </section>
+
+        <section class="hobbies-section">
+            <h2>DEVELOPER MATRIX // INTERESTS & HOBBIES</h2>
+            <div class="hobby-grid">
+                <article class="hobby-card">
+                    <h3>01 / Audio Frequency Engineering</h3>
+                    <p>Studying music theory tracking mechanics, complex fretboard geometric scale modal improvisation paths, and signal multi-effects chains.</p>
+                </article>
+                <article class="hobby-card">
+                    <h3>02 / Biomechanical Strength Training</h3>
+                    <p>Executing systematic structural muscle mass compound routines, monitoring physical tracking loops, and perfecting compound lifting trajectories.</p>
+                </article>
+                <article class="hobby-card">
+                    <h3>03 / Virtual Sandbox Simulation</h3>
+                    <p>Analyzing technical deep sea open-world progression combat dynamics, interactive item generation math, and mechanical gaming engine boundaries.</p>
+                </article>
+                <article class="hobby-card">
+                    <h3>04 / Creative Prose Compilation</h3>
+                    <p>Structuring abstract rhythmic rhythm dump files, metaphoric logic statements, and translating psychological conditions into tangible conceptual texts.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Core Profile Registry. Hand-coded via Semantic Web Specifications.</p>
+    </footer>
+
+</body>
+</html>

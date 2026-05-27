@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luke Arellano // Connection Uplink</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        :root {
+            --bg-base: #0f0f11;
+            --bg-surface: #16161a;
+            --border-tech: #242429;
+            --text-bright: #f4f4f6;
+            --text-dim: #8e8e93;
+        }
+        body {
+            background-color: var(--bg-base);
+            color: var(--text-bright);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            line-height: 1.6;
+            padding: 0 20px;
+        }
+        header {
+            max-width: 600px;
+            margin: 40px auto;
+            padding-bottom: 30px;
+            border-bottom: 1px dashed var(--border-tech);
+        }
+        .header-title {
+            font-size: 2rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+        .header-sub {
+            color: var(--text-dim);
+            font-size: 0.95rem;
+            margin-top: 4px;
+        }
+        nav {
+            margin-top: 20px;
+        }
+        nav a {
+            color: var(--text-dim);
+            text-decoration: none;
+            font-size: 0.9rem;
+            margin-right: 15px;
+            transition: color 0.2s ease;
+        }
+        nav a.active, nav a:hover {
+            color: var(--text-bright);
+            font-weight: 600;
+        }
+        main {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .form-section {
+            padding: 30px 0;
+        }
+        .form-section h2 {
+            font-size: 1.4rem;
+            margin-bottom: 10px;
+        }
+        .form-section p {
+            color: var(--text-dim);
+            font-size: 0.95rem;
+            margin-bottom: 30px;
+        }
+        form {
+            background-color: var(--bg-surface);
+            border: 1px solid var(--border-tech);
+            padding: 35px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .input-wrapper {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        label {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--text-bright);
+            font-weight: 600;
+        }
+        input, select, textarea {
+            width: 100%;
+            background-color: var(--bg-base);
+            border: 1px solid var(--border-tech);
+            color: var(--text-bright);
+            padding: 12px 16px;
+            font-family: inherit;
+            font-size: 0.95rem;
+            transition: border-color 0.2s ease;
+        }
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: var(--text-dim);
+        }
+        button {
+            background-color: var(--text-bright);
+            color: var(--bg-base);
+            border: none;
+            padding: 14px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            cursor: pointer;
+            margin-top: 10px;
+            transition: opacity 0.2s ease;
+        }
+        button:hover {
+            opacity: 0.9;
+        }
+        footer {
+            max-width: 600px;
+            margin: 60px auto 40px auto;
+            border-top: 1px solid var(--border-tech);
+            padding-top: 20px;
+            text-align: center;
+        }
+        footer p {
+            color: #44444a;
+            font-size: 0.8rem;
+            letter-spacing: 0.5px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 class="header-title">LUKE ARELLANO</h1>
+        <p class="header-sub">Information Technology Major // Computing Security Foundations</p>
+        <nav>
+            <a href="index.html">[ 01 // Overview Hub ]</a>
+            <a href="contact.html" class="active">[ 02 // Connection Form ]</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="form-section">
+            <h2>Initialize Secure Transmission</h2>
+            <p>Have an interface infrastructure system layout to discuss, a guitar modulation signal chain to compare, or a fitness tracking metric architecture to submit? Authenticate below.</p>
+            
+            <form action="#" method="POST">
+                <div class="input-wrapper">
+                    <label for="userName">Identity Name / Organization</label>
+                    <input type="text" id="userName" name="userName" placeholder="e.g., Terminal Operator" required>
+                </div>
+
+                <div class="input-wrapper">
+                    <label for="userEmail">Network Communication Email</label>
+                    <input type="email" id="userEmail" name="userEmail" placeholder="operator@network.com" required>
+                </div>
+
+                <div class="input-wrapper">
+                    <label for="inquiryType">Transmission Domain Matrix</label>
+                    <select id="inquiryType" name="inquiryType">
+                        <option value="Audio Modulation">Audio Engineering / Fretboard Scaling</option>
+                        <option value="Kinetic Science">Biomechanical Strength Routine</option>
+                        <option value="System Design">Interface Deployment Architecture</option>
+                    </select>
+                </div>
+
+                <div class="input-wrapper">
+                    <label for="userMessage">Data Packet Brief / Message Body</label>
+                    <textarea id="userMessage" name="userMessage" rows="5" placeholder="Specify your architectural design goals or systemic constraints..." required></textarea>
+                </div>
+
+                <button type="submit">Execute Packet Broadcast</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Core Profile Registry. Hand-coded via Semantic Web Specifications.</p>
+    </footer>
+
+</body>
+</html>
